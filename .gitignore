@@ -32,7 +32,6 @@ yarn-error.log*
 # env files
 .env
 .env.*
-!.env.example
 
 # vercel
 .vercel
@@ -40,6 +39,3 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
-
-# drizzle generated migrations (keep if you add them intentionally)
-# /drizzle

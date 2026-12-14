@@ -4,48 +4,34 @@ import { useState, type FormEvent } from "react";
 import { profile, subjects } from "@/lib/content";
 import Reveal from "./Reveal";
 
-type Status = "idle" | "sending" | "sent" | "error";
+type Status = "idle" | "sent";
 
 export default function Contact() {
   const [subject, setSubject] = useState(subjects[0]);
   const [status, setStatus] = useState<Status>("idle");
   const [errors, setErrors] = useState<Record<string, string>>({});
-  const [serverError, setServerError] = useState("");
 
-  async function onSubmit(e: FormEvent<HTMLFormElement>) {
+  function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const form = e.currentTarget;
     const fd = new FormData(form);
-    const payload = {
-      name: String(fd.get("name") ?? ""),
-      email: String(fd.get("email") ?? ""),
-      message: String(fd.get("message") ?? ""),
-      subject,
-    };
+    const name = String(fd.get("name") ?? "").trim();
+    const email = String(fd.get("email") ?? "").trim();
+    const message = String(fd.get("message") ?? "").trim();
 
-    setStatus("sending");
-    setErrors({});
-    setServerError("");
+    const nextErrors: Record<string, string> = {};
+    if (name.length < 2) nextErrors.name = "Укажите имя";
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) nextErrors.email = "Укажите корректный email";
+    if (message.length < 10) nextErrors.message = "Сообщение должно быть от 10 символов";
 
-    try {
-      const res = await fetch("/api/contact", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(payload),
-      });
-      const data = await res.json().catch(() => ({}));
-      if (res.ok) {
-        setStatus("sent");
-        form.reset();
-        return;
-      }
-      if (data.errors) setErrors(data.errors);
-      else setServerError(data.error ?? "Что-то пошло не так");
-      setStatus("error");
-    } catch {
-      setServerError("Нет соединения. Попробуйте позже.");
-      setStatus("error");
-    }
+    setErrors(nextErrors);
+    if (Object.keys(nextErrors).length > 0) return;
+
+    const body = `${message}\n\n—\n${name}\n${email}`;
+    const href = `mailto:${profile.email}?subject=${encodeURIComponent(`${subject} — ${name}`)}&body=${encodeURIComponent(body)}`;
+
+    window.location.href = href;
+    setStatus("sent");
   }
 
   return (
@@ -58,7 +44,7 @@ export default function Contact() {
 
       <h2 className="display mb-20 text-[clamp(3.2rem,12vw,12rem)] md:mb-32">
         <Reveal mask>Давайте</Reveal>
-        <Reveal mask delay={120}>
+        <Reveal mask delay={120} className="outline-text">
           снимать кино
         </Reveal>
       </h2>
@@ -92,15 +78,19 @@ export default function Contact() {
         <Reveal className="md:col-span-7 md:col-start-6" delay={100}>
           {status === "sent" ? (
             <div className="flex min-h-[24rem] flex-col justify-center gap-6 border border-black/15 p-8 md:p-12">
-              <div className="display text-5xl md:text-7xl">Спасибо!</div>
+              <div className="display text-5xl md:text-7xl">Готово!</div>
               <p className="max-w-md text-lg text-black/70">
-                Сообщение получено. Я отвечу вам в ближайшие дни.
+                Открыл почтовый клиент с готовым письмом. Если он не открылся — напишите напрямую на{" "}
+                <a href={`mailto:${profile.email}`} className="link-u">
+                  {profile.email}
+                </a>
+                .
               </p>
               <button
                 onClick={() => setStatus("idle")}
                 className="link-u w-fit text-xs uppercase tracking-[0.2em]"
               >
-                Отправить ещё одно
+                Написать ещё
               </button>
             </div>
           ) : (
@@ -156,17 +146,12 @@ export default function Contact() {
                 {errors.message && <span className="text-sm text-black">— {errors.message}</span>}
               </label>
 
-              {serverError && <p className="text-sm">— {serverError}</p>}
-
               <button
                 type="submit"
-                disabled={status === "sending"}
-                className="group relative flex w-full items-center justify-between overflow-hidden bg-[#0a0a0a] px-8 py-6 text-[#f2f2f0] disabled:opacity-60 md:w-fit md:min-w-[22rem]"
+                className="group relative flex w-full items-center justify-between overflow-hidden bg-[#0a0a0a] px-8 py-6 text-[#f2f2f0] md:w-fit md:min-w-[22rem]"
               >
                 <span className="absolute inset-0 origin-left scale-x-0 bg-white/15 transition-transform duration-700 [transition-timing-function:var(--ease)] group-hover:scale-x-100" />
-                <span className="display relative text-2xl">
-                  {status === "sending" ? "Отправка…" : "Отправить"}
-                </span>
+                <span className="display relative text-2xl">Отправить</span>
                 <span className="relative text-2xl transition-transform duration-500 group-hover:translate-x-2">→</span>
               </button>
             </form>
