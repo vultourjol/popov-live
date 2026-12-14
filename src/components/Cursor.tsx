@@ -47,7 +47,7 @@ export default function Cursor() {
   }, []);
 
   return (
-    <div className="pointer-events-none fixed inset-0 z-[100] hidden mix-blend-difference [@media(hover:hover)_and_(pointer:fine)]:block">
+    <div className="pointer-events-none fixed inset-0 z-140 hidden mix-blend-difference [@media(hover:hover)_and_(pointer:fine)]:block">
       <div ref={dot} className="absolute left-0 top-0 h-1.5 w-1.5 rounded-full bg-white" />
       <div
         ref={ring}

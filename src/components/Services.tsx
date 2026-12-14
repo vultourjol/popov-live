@@ -8,7 +8,7 @@ export default function Services() {
   const [open, setOpen] = useState(0);
 
   return (
-    <section id="services" className="bg-[#0a0a0a] px-6 py-28 text-[#f2f2f0] md:px-10 md:py-44">
+    <section id="services" className="bg-ink px-6 py-28 text-paper md:px-10 md:py-44">
       <Reveal className="mb-12 flex items-center gap-4 text-xs uppercase tracking-[0.25em] text-white/60 md:mb-20">
         <span>(04)</span>
         <span className="h-px w-12 bg-white/30" />
@@ -55,7 +55,7 @@ export default function Services() {
                   </span>
                 </button>
                 <div
-                  className="grid transition-[grid-template-rows] duration-700 [transition-timing-function:var(--ease-out)]"
+                  className="grid transition-[grid-template-rows] duration-700 ease-out"
                   style={{ gridTemplateRows: isOpen ? "1fr" : "0fr" }}
                 >
                   <div className="overflow-hidden">

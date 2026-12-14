@@ -17,6 +17,8 @@
 
 html {
   background: var(--ink);
+  overscroll-behavior: none;
+  scrollbar-width: none;
 }
 
 body {
@@ -25,6 +27,13 @@ body {
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
+  overscroll-behavior: none;
+  scrollbar-width: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
 }
 
 ::selection {

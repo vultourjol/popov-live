@@ -12,10 +12,10 @@ export default function Showreel() {
     <section
       id="showreel"
       ref={ref}
-      className="relative h-[170svh] bg-[#0a0a0a] text-[#f2f2f0]"
+      className="relative h-[170svh] bg-ink text-paper"
       style={{ "--p": 0 } as React.CSSProperties}
     >
-      <div className="sticky top-0 flex h-[100svh] items-center justify-center overflow-hidden">
+      <div className="sticky top-0 flex h-svh items-center justify-center overflow-hidden">
         {/* expanding frame: p 0.2 → 0.6 */}
         <div
           className="absolute inset-0"
@@ -43,13 +43,11 @@ export default function Showreel() {
         </div>
 
         <a
-          href="https://vimeo.com"
-          target="_blank"
-          rel="noreferrer"
+          href="/404"
           data-cursor
           className="absolute bottom-8 left-1/2 z-10 flex -translate-x-1/2 items-center gap-4 border border-white/60 px-6 py-3 text-xs uppercase tracking-[0.25em] text-white backdrop-blur-sm transition-colors duration-500 hover:bg-white hover:text-black"
         >
-          <span className="block h-0 w-0 border-y-[6px] border-l-[10px] border-y-transparent border-l-current" />
+          <span className="block h-0 w-0 border-y-[6px] border-l-10 border-y-transparent border-l-current" />
           Смотреть
         </a>
       </div>

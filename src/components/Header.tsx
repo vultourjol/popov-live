@@ -41,7 +41,7 @@ export default function Header() {
 
   return (
     <>
-      <header className="fixed inset-x-0 top-0 z-[80] flex items-center justify-between px-6 py-5 text-white mix-blend-difference md:px-10 md:py-7 backdrop-blur-sm">
+      <header className="fixed inset-x-0 top-0 z-80 flex items-center justify-between bg-[#0a0a0a]/25 px-6 pb-5 pt-[calc(env(safe-area-inset-top)+1.25rem)] text-white backdrop-blur-md md:px-10 md:py-7">
         <a
           href="#top"
           onClick={(e) => go(e, "#top")}
@@ -77,14 +77,14 @@ export default function Header() {
         </button>
 
         <div
-          className="absolute inset-x-0 bottom-0 h-px origin-left bg-white/70"
+          className="absolute inset-x-0 bottom-0 h-1 origin-left bg-white/70"
           style={{ transform: `scaleX(${progress})` }}
         />
       </header>
 
       {/* Fullscreen menu */}
       <div
-        className="fixed inset-0 z-[70] flex flex-col justify-between bg-[#f2f2f0] px-6 pb-8 pt-28 text-[#0a0a0a] md:px-10"
+        className="fixed inset-0 z-70 flex flex-col justify-between bg-paper px-6 pb-[calc(env(safe-area-inset-bottom)+2rem)] pt-[calc(env(safe-area-inset-top)+7rem)] text-ink md:px-10 md:pb-8 md:pt-28"
         style={{
           clipPath: open ? "inset(0 0 0 0)" : "inset(0 0 100% 0)",
           transition: "clip-path 0.9s var(--ease)",

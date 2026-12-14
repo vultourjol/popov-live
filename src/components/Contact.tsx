@@ -35,7 +35,7 @@ export default function Contact() {
   }
 
   return (
-    <section id="contact" className="bg-[#f2f2f0] px-6 py-6 text-[#0a0a0a] md:px-6 md:py-44">
+    <section id="contact" className="bg-paper px-6 py-6 text-ink md:px-6 md:py-44">
       <Reveal className="mb-12 flex items-center gap-4 text-xs uppercase tracking-[0.25em] md:mb-20">
         <span>(06)</span>
         <span className="h-px w-12 bg-black/40" />
@@ -70,7 +70,7 @@ export default function Contact() {
 
         <Reveal className="md:col-span-7 md:col-start-6" delay={100}>
           {status === "sent" ? (
-            <div className="flex min-h-[24rem] flex-col justify-center gap-6 border border-black/15 p-8 md:p-12">
+            <div className="flex min-h-96 flex-col justify-center gap-6 border border-black/15 p-8 md:p-12">
               <div className="display text-5xl md:text-7xl">Готово!</div>
               <p className="max-w-md text-lg text-black/70">
                 Открыл почтовый клиент с готовым письмом. Если он не открылся — напишите напрямую на{" "}
@@ -99,7 +99,7 @@ export default function Contact() {
                       aria-pressed={subject === s}
                       className={`rounded-full border px-5 py-2 text-sm transition-colors duration-300 ${
                         subject === s
-                          ? "border-[#0a0a0a] bg-[#0a0a0a] text-[#f2f2f0]"
+                          ? "border-ink bg-ink text-paper"
                           : "border-black/25 hover:border-black"
                       }`}
                     >
@@ -141,9 +141,9 @@ export default function Contact() {
 
               <button
                 type="submit"
-                className="group relative flex w-full items-center justify-between overflow-hidden bg-[#0a0a0a] px-8 py-6 text-[#f2f2f0] md:w-fit md:min-w-[22rem]"
+                className="group relative flex w-full items-center justify-between overflow-hidden bg-ink px-8 py-6 text-paper md:w-fit md:min-w-88"
               >
-                <span className="absolute inset-0 origin-left scale-x-0 bg-white/15 transition-transform duration-700 [transition-timing-function:var(--ease)] group-hover:scale-x-100" />
+                <span className="absolute inset-0 origin-left scale-x-0 bg-white/15 transition-transform duration-700 ease-(--ease) group-hover:scale-x-100" />
                 <span className="display relative text-2xl">Отправить</span>
                 <span className="relative text-2xl transition-transform duration-500 group-hover:translate-x-2">→</span>
               </button>

@@ -12,9 +12,9 @@ const legalLinks = [
 
 export default function Footer() {
   return (
-    <footer className="overflow-hidden bg-[#0a0a0a] px-6 pb-6 pt-16 text-[#f2f2f0] md:px-10 md:pt-24">
+    <footer className="overflow-hidden bg-ink px-6 pb-[calc(env(safe-area-inset-bottom)+1.5rem)] pt-16 text-paper md:px-10 md:pb-6 md:pt-24">
       <div className="mb-10 flex flex-col justify-between gap-6 text-xs uppercase tracking-[0.2em] text-white/60 md:flex-row md:items-center">
-        <span>© {new Date().getFullYear()} {profile.firstName} {profile.lastName}</span>
+        <span>© {new Date().getFullYear()} Максим Попов</span>
         <div className="flex flex-wrap gap-x-6 gap-y-2">
           {legalLinks.map((link) => (
             <Link key={link.href} href={link.href} className="link-u hover:text-white">

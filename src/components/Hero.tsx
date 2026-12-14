@@ -14,7 +14,7 @@ export default function Hero() {
     <section
       id="top"
       ref={ref}
-      className="relative flex min-h-[100svh] flex-col justify-between overflow-hidden bg-[#0a0a0a] px-6 pb-8 pt-28 md:px-10"
+      className="relative flex min-h-svh flex-col justify-between overflow-hidden bg-ink px-6 pb-8 pt-28 md:px-10"
       style={{ "--p": 0 } as React.CSSProperties}
     >
       {/* Portrait — full-bleed background */}
@@ -31,7 +31,7 @@ export default function Hero() {
             fetchPriority="high"
           />
         </div>
-        <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0a] via-transparent to-[#0a0a0a]/40" />
+        <div className="absolute inset-0 bg-linear-to-t from-ink via-transparent to-ink/40" />
       </div>
 
       {/* Top meta */}
@@ -59,7 +59,7 @@ export default function Hero() {
 
       {/* Bottom */}
       <div className="relative z-10 mt-6 flex items-end justify-between text-[11px] uppercase tracking-[0.25em] text-white/70 md:text-xs">
-        <Reveal hero delay={600} className="max-w-[16rem] leading-relaxed normal-case tracking-normal md:text-sm">
+        <Reveal hero delay={600} className="leading-relaxed normal-case tracking-normal md:text-sm">
           От идеи до эфира. От замысла до результата.
         </Reveal>
         <Reveal hero delay={700}>

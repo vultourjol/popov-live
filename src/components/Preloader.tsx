@@ -40,7 +40,7 @@ export default function Preloader() {
   return (
     <div
       aria-hidden
-      className="fixed inset-0 z-[95] flex items-end justify-between bg-[#f2f2f0] p-6 text-[#0a0a0a] md:p-10"
+      className="fixed inset-0 z-95 flex items-end justify-between bg-paper p-6 text-ink md:p-10"
       style={{
         transform: done ? "translateY(-100%)" : "translateY(0)",
         transition: "transform 1.1s var(--ease)",

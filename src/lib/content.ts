@@ -3,13 +3,11 @@ export const profile = {
   lastName: "Попов",
   role: "Режиссёр / Медиапродюсер",
   city: "Москва",
-  email: "hello@artemvolkov.film",
-  phone: "+7 (900) 000-00-00",
+  email: "Popovs-m@yandex.ru",
+  phone: "+7 (905) 509-05-58",
   socials: [
-    { label: "Instagram", href: "https://instagram.com" },
-    { label: "Vimeo", href: "https://vimeo.com" },
-    { label: "YouTube", href: "https://youtube.com" },
-    { label: "Telegram", href: "https://t.me" },
+    { label: "Instagram", href: "https://www.instagram.com/max.popov.13?fqnt=MWg0eG9kdWV6dW5hag==" },
+    { label: "Telegram", href: "https://t.me/MaksPopov13" },
   ],
 };
 
@@ -18,7 +16,7 @@ export const nav = [
   { label: "Работы", href: "#works" },
   { label: "Showreel", href: "#showreel" },
   { label: "Услуги", href: "#services" },
-  { label: "Награды", href: "#awards" },
+  { label: "Архив", href: "#awards" },
   { label: "Контакты", href: "#contact" },
 ];
 
@@ -29,6 +27,7 @@ export const works = [
     year: "2023",
     role: "Режиссёр, соорганизатор",
     image: "/images/work-2.jpg",
+    images: ["/images/work-2.jpg", "/images/work-1.jpg", "/images/work-3.jpg", "/images/work-4.jpg"],
   },
   {
     title: "Восточный экономический форум (ВЭФ)",
@@ -36,6 +35,7 @@ export const works = [
     year: "2023",
     role: "Режиссёр",
     image: "/images/work-3.jpg",
+    images: ["/images/work-3.jpg", "/images/work-2.jpg", "/images/set.jpg", "/images/work-4.jpg"],
   },
   {
     title: "Форум «Вести-Финанс»",
@@ -43,6 +43,7 @@ export const works = [
     year: "2023",
     role: "Режиссёр, соорганизатор",
     image: "/images/work-1.jpg",
+    images: ["/images/work-1.jpg", "/images/work-2.jpg", "/images/work-3.jpg", "/images/set.jpg"],
   },
   {
     title: "Режиссура многокамерных трансляций",
@@ -50,6 +51,7 @@ export const works = [
     year: "2023",
     role: "Рабочие моменты: аппаратная и площадка прямого эфира • уверенное владение vMix",
     image: "/images/work-4.jpg",
+    images: ["/images/work-4.jpg", "/images/set.jpg", "/images/work-1.jpg", "/images/work-3.jpg"],
   },
   {
     title: "Спорт в прямом эфире",
@@ -57,6 +59,7 @@ export const works = [
     year: "2023",
     role: "Режиссёр",
     image: "/images/set.jpg",
+    images: ["/images/set.jpg", "/images/work-1.jpg", "/images/work-2.jpg", "/images/work-4.jpg"],
   },
   {
     title: "Спортивные и культурно-массовые события",
@@ -64,6 +67,7 @@ export const works = [
     year: "2023",
     role: "Режиссёр",
     image: "/images/set.jpg",
+    images: ["/images/set.jpg", "/images/work-3.jpg", "/images/work-2.jpg", "/images/work-1.jpg"],
   },
   {
     title: "Проекты о психологии",
@@ -71,6 +75,7 @@ export const works = [
     year: "2023",
     role: "Режиссёр",
     image: "/images/set.jpg",
+    images: ["/images/set.jpg", "/images/work-4.jpg", "/images/work-1.jpg", "/images/work-2.jpg"],
   },
   {
     title: "Документальные и культурные проекты",
@@ -78,6 +83,7 @@ export const works = [
     year: "2023",
     role: "Режиссёр",
     image: "/images/set.jpg",
+    images: ["/images/set.jpg", "/images/work-2.jpg", "/images/work-3.jpg", "/images/work-4.jpg"],
   },
 ];
 
@@ -108,11 +114,11 @@ export const services = [
 ];
 
 export const awards = [
-  { year: "2022", name: "ПМЭФ • ВЭФ • ВЭБ.РФ", place: "Москва" },
-  { year: "2023", name: "Яндекс Scale • VK NFT Fest • МТС True Tech", place: "Москва" },
-  { year: "2024", name: "«Вести-Финанс» • СПК ЧС", place: "Москва" },
-  { year: "2025", name: "ИД «Коммерсантъ» • «Деловая Россия»", place: "Москва" },
-  { year: "2026", name: "Институт инновационных психотехнологий", place: "Москва" },
+  { year: "2022", name: "ПМЭФ • ВЭФ • ВЭБ.РФ" },
+  { year: "2023", name: "Яндекс Scale • VK NFT Fest • МТС True Tech" },
+  { year: "2024", name: "«Вести-Финанс» • СПК ЧС" },
+  { year: "2025", name: "ИД «Коммерсантъ» • «Деловая Россия»" },
+  { year: "2026", name: "Институт инновационных психотехнологий" },
 ];
 
 export const quotes = [

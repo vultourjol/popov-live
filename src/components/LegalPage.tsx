@@ -16,7 +16,7 @@ type Props = {
 
 export default function LegalPage({ title, updated, intro, sections }: Props) {
   return (
-    <main className="min-h-[100svh] bg-[#0a0a0a] px-6 py-16 text-[#f2f2f0] md:px-10 md:py-24">
+    <main className="min-h-svh bg-ink px-6 pb-[calc(env(safe-area-inset-bottom)+2rem)] pt-[calc(env(safe-area-inset-top)+2rem)] text-paper md:px-10 md:py-24">
       <div className="mx-auto max-w-3xl">
         <Link
           href="/"
@@ -39,7 +39,7 @@ export default function LegalPage({ title, updated, intro, sections }: Props) {
         </div>
 
         <div className="mt-16 border-t border-white/15 pt-6 text-xs uppercase tracking-[0.2em] text-white/40">
-          © {new Date().getFullYear()} {profile.firstName} {profile.lastName}
+          © {new Date().getFullYear()} Максим Попов
         </div>
       </div>
     </main>
