@@ -25,10 +25,20 @@ export default function About() {
           <Reveal className="text-lg leading-relaxed text-black/75 md:text-xl">
             От рекламы - до документальных фильмов.   
             Прямые трансляции мероприятий любой сложности.
-          </Reveal>
-          <Reveal delay={100} className="text-base leading-relaxed text-black/60">
             От небольших подкастов вплоть до масштабных форумов и концертов,
             а также спортивных игр.
+          </Reveal>
+          <Reveal delay={100} className="text-base leading-relaxed text-black/60">
+            2006–2018 / ВГТРК
+          </Reveal>
+          <Reveal delay={100} className="text-base leading-relaxed text-black/60">
+            Режиссёр и выпускающий режиссёр новостных и тематических программ.
+          </Reveal>
+          <Reveal delay={100} className="text-base leading-relaxed text-black/60">
+            С 2017 года / Собственный продакшн 
+          </Reveal>
+          <Reveal delay={100} className="text-base leading-relaxed text-black/60">
+            Производство контента, прямые эфиры, организация съёмок и технические решения.
           </Reveal>
           <Reveal delay={200} className="grid grid-cols-2 gap-6 border-t border-black/15 pt-8 text-sm">
             <div>

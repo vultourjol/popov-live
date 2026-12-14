@@ -7,11 +7,11 @@ export default function Awards() {
       <Reveal className="mb-12 flex items-center gap-4 text-xs uppercase tracking-[0.25em] md:mb-20">
         <span>(05)</span>
         <span className="h-px w-12 bg-black/40" />
-        <span>Награды и фестивали</span>
+        <span>За кадром больших событий</span>
       </Reveal>
 
       <h2 className="display mb-16 text-[clamp(3rem,10vw,10rem)] md:mb-24">
-        <Reveal mask>Признание</Reveal>
+        <Reveal mask>Профессиональный архив</Reveal>
       </h2>
 
       <ul className="border-t border-black/20">

@@ -60,7 +60,7 @@ export default function Hero() {
       {/* Bottom */}
       <div className="relative z-10 mt-6 flex items-end justify-between text-[11px] uppercase tracking-[0.25em] text-white/70 md:text-xs">
         <Reveal hero delay={600} className="max-w-[16rem] leading-relaxed normal-case tracking-normal md:text-sm">
-          Истории, которые остаются в тишине после титров.
+          От идеи до эфира. От замысла до результата.
         </Reveal>
         <Reveal hero delay={700}>
           <button
