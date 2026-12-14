@@ -44,7 +44,7 @@ export default function Works() {
 
       <h2 className="display mb-16 text-[clamp(3.5rem,14vw,14rem)] md:mb-28">
         <Reveal mask>Работы</Reveal>
-        <Reveal mask delay={120} className="outline-text">
+        <Reveal mask delay={120}>
           2020—2024
         </Reveal>
       </h2>

@@ -21,7 +21,7 @@ export default function Services() {
           <Reveal mask delay={100}>
             могу быть
           </Reveal>
-          <Reveal mask delay={200} className="outline-text">
+          <Reveal mask delay={200}>
             полезен
           </Reveal>
         </h2>
