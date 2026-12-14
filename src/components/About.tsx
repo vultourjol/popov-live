@@ -13,7 +13,7 @@ export default function About() {
 
       <ScrollText
         className="display max-w-[22ch] text-[clamp(2rem,6.2vw,6.5rem)] leading-[0.98]"
-        text="Я снимаю кино о людях, которые молчат громче, чем говорят. Двенадцать лет в индустрии — от первых короткометражек до международных фестивалей."
+        text="Я снимаю ВИДЕО и ФОТО. Все что может позволить запечатлеть момент жизни. Про людей, чьи судьбы меняли ход истории, но об этом широко не говорили."
       />
 
       <div className="mt-20 grid gap-12 md:mt-32 md:grid-cols-12 md:gap-10">
@@ -23,21 +23,17 @@ export default function About() {
 
         <div className="flex flex-col justify-end gap-8 md:col-span-6 md:col-start-7">
           <Reveal className="text-lg leading-relaxed text-black/75 md:text-xl">
-            Начинал как оператор-постановщик, затем перешёл в режиссуру и продюсирование. Верю, что хорошее кино
-            рождается из точной драматургии, честного взгляда и команды, которой доверяешь.
+            От рекламы - до документальных фильмов.   
+            Прямые трансляции мероприятий любой сложности.
           </Reveal>
           <Reveal delay={100} className="text-base leading-relaxed text-black/60">
-            Сегодня работаю над полнометражными проектами, документальными фильмами и бренд-историями. Как продюсер
-            помогаю авторам пройти путь от идеи до фестивальной премьеры и проката.
+            От небольших подкастов вплоть до масштабных форумов и концертов,
+            а также спортивных игр.
           </Reveal>
           <Reveal delay={200} className="grid grid-cols-2 gap-6 border-t border-black/15 pt-8 text-sm">
             <div>
-              <div className="mb-2 text-xs uppercase tracking-[0.2em] text-black/50">Образование</div>
-              ВГИК, режиссёрский факультет
-            </div>
-            <div>
               <div className="mb-2 text-xs uppercase tracking-[0.2em] text-black/50">Языки</div>
-              Русский, English, Deutsch
+              Русский, English
             </div>
           </Reveal>
         </div>

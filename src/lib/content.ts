@@ -19,7 +19,7 @@ export const nav = [
   { label: "Showreel", href: "#showreel" },
   { label: "Услуги", href: "#services" },
   { label: "Награды", href: "#awards" },
-  { label: "Контакт", href: "#contact" },
+  { label: "Контакты", href: "#contact" },
 ];
 
 export const works = [
@@ -96,7 +96,7 @@ export const awards = [
 
 export const quotes = [
   {
-    text: "Кино, в котором тишина говорит громче диалогов. Редкая визуальная дисциплина.",
+    text: "Кино, в котором тишина говорит громче диалогов.",
     author: "Variety",
   },
   {

@@ -13,7 +13,7 @@ export default function Quotes() {
   }, [i]);
 
   return (
-    <section className="bg-[#0a0a0a] px-6 py-28 text-[#f2f2f0] md:px-10 md:py-40">
+    <section className="bg-[#0a0a0a] px-6 py-28 text-[#f2f2f0] md:px-10 md:py-22">
       <Reveal className="mb-12 text-xs uppercase tracking-[0.25em] text-white/60">Пресса о работах</Reveal>
 
       <div className="relative min-h-[18rem] md:min-h-[24rem]">

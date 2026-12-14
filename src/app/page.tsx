@@ -3,7 +3,6 @@ import Cursor from "@/components/Cursor";
 import Preloader from "@/components/Preloader";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
-import Marquee from "@/components/Marquee";
 import About from "@/components/About";
 import Works from "@/components/Works";
 import Showreel from "@/components/Showreel";
@@ -23,7 +22,6 @@ export default function HomePage() {
       <Header />
       <main>
         <Hero />
-        <Marquee items={["Режиссёр", "Продюсер", "Сценарист", "Кино"]} />
         <About />
         <Works />
         <Showreel />
@@ -31,7 +29,6 @@ export default function HomePage() {
         <Services />
         <Awards />
         <Quotes />
-        <Marquee items={["Напишите мне", "Let's talk", "Напишите мне", "Let's talk"]} duration={45} />
         <Contact />
       </main>
       <Footer />

@@ -44,8 +44,8 @@ function Counter({ value, suffix }: { value: number; suffix: string }) {
 
 export default function Stats() {
   return (
-    <section className="bg-[#f2f2f0] px-6 py-24 text-[#0a0a0a] md:px-10 md:py-36">
-      <div className="grid grid-cols-2 gap-y-16 border-t border-black/15 pt-12 md:grid-cols-4">
+    <section className="bg-[#f2f2f0] px-6 text-[#0a0a0a] md:px-10">
+      <div className="grid grid-cols-2 gap-y-16 border-t border-black/15 py-12 md:grid-cols-4">
         {stats.map((s, i) => (
           <Reveal key={s.label} delay={i * 100} className="md:border-l md:border-black/15 md:pl-8 md:first:border-l-0 md:first:pl-0">
             <div className="display text-[clamp(4rem,12vw,11rem)]">

@@ -97,16 +97,6 @@ img {
   transform: none;
 }
 
-/* Marquee */
-.marquee {
-  display: flex;
-  width: max-content;
-  animation: marquee var(--dur, 30s) linear infinite;
-}
-@keyframes marquee {
-  to { transform: translateX(-50%); }
-}
-
 /* Link underline */
 .link-u {
   position: relative;
@@ -163,7 +153,6 @@ img {
     transform: none;
     opacity: 1;
   }
-  .marquee,
   .grain::after {
     animation: none;
   }

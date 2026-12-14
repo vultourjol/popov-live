@@ -35,19 +35,12 @@ export default function Contact() {
   }
 
   return (
-    <section id="contact" className="bg-[#f2f2f0] px-6 pb-28 pt-28 text-[#0a0a0a] md:px-10 md:pb-44 md:pt-44">
+    <section id="contact" className="bg-[#f2f2f0] px-6 py-6 text-[#0a0a0a] md:px-6 md:py-44">
       <Reveal className="mb-12 flex items-center gap-4 text-xs uppercase tracking-[0.25em] md:mb-20">
         <span>(06)</span>
         <span className="h-px w-12 bg-black/40" />
-        <span>Контакт</span>
+        <span>Контакты</span>
       </Reveal>
-
-      <h2 className="display mb-20 text-[clamp(3.2rem,12vw,12rem)] md:mb-32">
-        <Reveal mask>Давайте</Reveal>
-        <Reveal mask delay={120} className="outline-text">
-          снимать кино
-        </Reveal>
-      </h2>
 
       <div className="grid gap-16 md:grid-cols-12 md:gap-10">
         <div className="flex flex-col gap-10 md:col-span-4">

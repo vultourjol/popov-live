@@ -61,11 +61,17 @@ export default function Header() {
           <span className="relative block h-3 w-7">
             <span
               className="absolute left-0 h-px w-full bg-white transition-all duration-500"
-              style={{ top: open ? "50%" : "0", transform: open ? "rotate(45deg)" : "none" }}
+              style={{
+                top: open ? "calc(50% - 0.5px)" : "0",
+                transform: open ? "rotate(45deg)" : "none",
+              }}
             />
             <span
               className="absolute left-0 h-px w-full bg-white transition-all duration-500"
-              style={{ top: open ? "50%" : "100%", transform: open ? "rotate(-45deg)" : "none" }}
+              style={{
+                top: open ? "calc(50% - 0.5px)" : "calc(100% - 1px)",
+                transform: open ? "rotate(-45deg)" : "none",
+              }}
             />
           </span>
         </button>
