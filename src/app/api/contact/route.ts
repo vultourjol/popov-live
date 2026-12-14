@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { db } from "@/db";
+import { getDb } from "@/db";
 import { contactMessages } from "@/db/schema";
 
 export const dynamic = "force-dynamic";
@@ -32,7 +32,7 @@ export async function POST(request: Request) {
   }
 
   try {
-    await db.insert(contactMessages).values({ name, email, subject, message });
+    await getDb().insert(contactMessages).values({ name, email, subject, message });
   } catch (e) {
     console.error("contact insert failed", e);
     return NextResponse.json({ error: "Не удалось отправить сообщение" }, { status: 500 });
