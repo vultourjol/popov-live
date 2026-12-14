@@ -16,19 +16,21 @@ export default function Cursor() {
       rx = -100,
       ry = -100,
       raf = 0,
-      scale = 1;
+      scale = 1,
+      targetScale = 1;
 
     const onMove = (e: MouseEvent) => {
       x = e.clientX;
       y = e.clientY;
       const target = e.target as HTMLElement | null;
       const interactive = !!target?.closest("a, button, input, textarea, select, [data-cursor]");
-      scale = interactive ? 2.2 : 1;
+      targetScale = interactive ? 1.6 : 1;
     };
 
     const loop = () => {
       rx += (x - rx) * 0.16;
       ry += (y - ry) * 0.16;
+      scale += (targetScale - scale) * 0.16;
       if (dot.current) dot.current.style.transform = `translate3d(${x}px, ${y}px, 0) translate(-50%, -50%)`;
       if (ring.current)
         ring.current.style.transform = `translate3d(${rx}px, ${ry}px, 0) translate(-50%, -50%) scale(${scale})`;
@@ -49,7 +51,7 @@ export default function Cursor() {
       <div ref={dot} className="absolute left-0 top-0 h-1.5 w-1.5 rounded-full bg-white" />
       <div
         ref={ring}
-        className="absolute left-0 top-0 h-9 w-9 rounded-full border border-white transition-[scale] duration-300"
+        className="absolute left-0 top-0 h-9 w-9 rounded-full border border-white"
       />
     </div>
   );
