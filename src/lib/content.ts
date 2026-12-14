@@ -27,7 +27,7 @@ export const works = [
     year: "2023",
     role: "Режиссёр, соорганизатор",
     image: "/images/work-2.jpg",
-    images: ["/images/work-2.jpg", "/images/work-1.jpg", "/images/work-3.jpg", "/images/work-4.jpg"],
+    images: ["/images/work-1.jpg", "/images/work-2.jpg", "/images/work-3.jpg"],
   },
   {
     title: "Восточный экономический форум (ВЭФ)",
@@ -35,7 +35,7 @@ export const works = [
     year: "2023",
     role: "Режиссёр",
     image: "/images/work-3.jpg",
-    images: ["/images/work-3.jpg", "/images/work-2.jpg", "/images/set.jpg", "/images/work-4.jpg"],
+    images: ["/images/work-4.jpg", "/images/work-5.jpg"],
   },
   {
     title: "Форум «Вести-Финанс»",
@@ -43,7 +43,7 @@ export const works = [
     year: "2023",
     role: "Режиссёр, соорганизатор",
     image: "/images/work-1.jpg",
-    images: ["/images/work-1.jpg", "/images/work-2.jpg", "/images/work-3.jpg", "/images/set.jpg"],
+    images: [],
   },
   {
     title: "Режиссура многокамерных трансляций",
@@ -51,7 +51,7 @@ export const works = [
     year: "2023",
     role: "Рабочие моменты: аппаратная и площадка прямого эфира • уверенное владение vMix",
     image: "/images/work-4.jpg",
-    images: ["/images/work-4.jpg", "/images/set.jpg", "/images/work-1.jpg", "/images/work-3.jpg"],
+    images: ["/images/work-6.jpg", "/images/work-7.jpg"],
   },
   {
     title: "Спорт в прямом эфире",
@@ -59,7 +59,7 @@ export const works = [
     year: "2023",
     role: "Режиссёр",
     image: "/images/set.jpg",
-    images: ["/images/set.jpg", "/images/work-1.jpg", "/images/work-2.jpg", "/images/work-4.jpg"],
+    images: ["/images/work-8.jpg"],
   },
   {
     title: "Спортивные и культурно-массовые события",
@@ -67,7 +67,7 @@ export const works = [
     year: "2023",
     role: "Режиссёр",
     image: "/images/set.jpg",
-    images: ["/images/set.jpg", "/images/work-3.jpg", "/images/work-2.jpg", "/images/work-1.jpg"],
+    images: [],
   },
   {
     title: "Проекты о психологии",
@@ -75,7 +75,7 @@ export const works = [
     year: "2023",
     role: "Режиссёр",
     image: "/images/set.jpg",
-    images: ["/images/set.jpg", "/images/work-4.jpg", "/images/work-1.jpg", "/images/work-2.jpg"],
+    images: ["/images/work-9.jpg", "/images/work-10.jpg"],
   },
   {
     title: "Документальные и культурные проекты",
@@ -83,7 +83,7 @@ export const works = [
     year: "2023",
     role: "Режиссёр",
     image: "/images/set.jpg",
-    images: ["/images/set.jpg", "/images/work-2.jpg", "/images/work-3.jpg", "/images/work-4.jpg"],
+    images: ["/images/work-11.jpg"],
   },
 ];
 

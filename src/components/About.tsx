@@ -24,13 +24,13 @@ export default function About() {
 
       <div className="mt-20 grid gap-12 md:mt-32 md:grid-cols-12 md:gap-10">
         <Reveal className="md:col-span-5">
-          <ParallaxImage src="/images/set.jpg" alt="Съёмочная площадка" className="aspect-4/5" />
+          <ParallaxImage src="/images/me.jpg" alt="Съёмочная площадка" className="aspect-4/5" />
         </Reveal>
 
         <div className="flex flex-col justify-end md:col-span-6 md:col-start-7">
           <Reveal>
             <p className="text-xs uppercase tracking-[0.25em] text-black/45">Направление</p>
-            <p className="display mt-5 text-[clamp(1.9rem,3.5vw,3.6rem)] leading-[1] text-black/90">
+            <p className="display mt-5 text-[clamp(1.9rem,3.5vw,3.6rem)] leading-none text-black/90">
               От рекламы
               <br />
               <span className="text-black/35">до документальных фильмов</span>

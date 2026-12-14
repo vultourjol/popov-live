@@ -26,7 +26,7 @@ export default function Showreel() {
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/images/work-1.jpg"
+            src="/images/set.jpg"
             alt="Showreel"
             loading="lazy"
             className="h-full w-full object-cover grayscale"

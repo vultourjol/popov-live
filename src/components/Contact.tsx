@@ -97,7 +97,7 @@ export default function Contact() {
                       key={s}
                       onClick={() => setSubject(s)}
                       aria-pressed={subject === s}
-                      className={`rounded-full border px-5 py-2 text-sm transition-colors duration-300 ${
+                      className={`border px-5 py-2 text-sm transition-colors duration-300 ${
                         subject === s
                           ? "border-ink bg-ink text-paper"
                           : "border-black/25 hover:border-black"
