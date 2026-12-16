@@ -5,7 +5,7 @@ export default function Awards() {
   return (
     <section id="awards" className="bg-paper px-6 py-28 text-ink md:px-10 md:py-44">
       <Reveal className="mb-12 flex items-center gap-4 text-xs uppercase tracking-[0.25em] md:mb-20">
-        <span>(05)</span>
+        <span>(06)</span>
         <span className="h-px w-12 bg-black/40" />
         <span>За кадром больших событий</span>
       </Reveal>

@@ -37,7 +37,7 @@ export default function Contact() {
   return (
     <section id="contact" className="bg-paper px-6 py-6 text-ink md:px-6 md:py-44">
       <Reveal className="mb-12 flex items-center gap-4 text-xs uppercase tracking-[0.25em] md:mb-20">
-        <span>(06)</span>
+        <span>(07)</span>
         <span className="h-px w-12 bg-black/40" />
         <span>Контакты</span>
       </Reveal>

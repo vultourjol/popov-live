@@ -84,7 +84,7 @@ export default function Header() {
 
       {/* Fullscreen menu */}
       <div
-        className="fixed inset-0 z-70 flex flex-col justify-between bg-paper px-6 pb-[calc(env(safe-area-inset-bottom)+2rem)] pt-[calc(env(safe-area-inset-top)+7rem)] text-ink md:px-10 md:pb-8 md:pt-28"
+        className="fixed inset-0 z-70 flex flex-col justify-between gap-8 overflow-y-auto overscroll-contain bg-paper px-6 pb-[calc(env(safe-area-inset-bottom)+2rem)] pt-[calc(env(safe-area-inset-top)+7rem)] text-ink md:px-10 md:pb-8 md:pt-28"
         style={{
           clipPath: open ? "inset(0 0 0 0)" : "inset(0 0 100% 0)",
           transition: "clip-path 0.9s var(--ease)",
@@ -99,7 +99,7 @@ export default function Header() {
                 href={n.href}
                 tabIndex={open ? 0 : -1}
                 onClick={(e) => go(e, n.href)}
-                className="display group flex items-baseline justify-between py-2 text-[13vw] transition-transform duration-700 md:text-[8vw]"
+                className="display group flex items-baseline justify-between py-2 text-[8.5vw] transition-transform duration-700 md:text-[4.2vw]"
                 style={{
                   transform: open ? "none" : "translateY(100%)",
                   transitionDelay: open ? `${250 + i * 60}ms` : "0ms",

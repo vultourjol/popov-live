@@ -8,6 +8,7 @@ import Works from "@/components/Works";
 import Showreel from "@/components/Showreel";
 import Stats from "@/components/Stats";
 import Services from "@/components/Services";
+import Gallery from "@/components/Gallery";
 import Awards from "@/components/Awards";
 import Quotes from "@/components/Quotes";
 import Contact from "@/components/Contact";
@@ -27,6 +28,7 @@ export default function HomePage() {
         <Showreel />
         <Stats />
         <Services />
+        <Gallery />
         <Awards />
         <Quotes />
         <Contact />

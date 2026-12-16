@@ -14,12 +14,12 @@ export default function Quotes() {
 
   return (
     <section className="bg-ink px-6 py-28 text-paper md:px-10 md:py-22">
-      <Reveal className="mb-12 text-xs uppercase tracking-[0.25em] text-white/60">Пресса о работах</Reveal>
+      <Reveal className="mb-12 text-xs uppercase tracking-[0.25em] text-white/60">Отзывы</Reveal>
 
       <div className="relative min-h-72 md:min-h-96">
         {quotes.map((q, idx) => (
           <figure
-            key={q.author}
+            key={idx}
             className="absolute inset-0 transition-all duration-1000 ease-out"
             style={{
               opacity: idx === i ? 1 : 0,
@@ -31,17 +31,16 @@ export default function Quotes() {
             <blockquote className="display max-w-[20ch] text-[clamp(2rem,6vw,6rem)] leading-none">
               «{q.text}»
             </blockquote>
-            <figcaption className="mt-8 text-xs uppercase tracking-[0.25em] text-white/60">— {q.author}</figcaption>
           </figure>
         ))}
       </div>
 
       <div className="mt-6 flex gap-3">
-        {quotes.map((q, idx) => (
+        {quotes.map((_, idx) => (
           <button
-            key={q.author}
+            key={idx}
             onClick={() => setI(idx)}
-            aria-label={`Цитата ${idx + 1}`}
+            aria-label={`Отзыв ${idx + 1}`}
             className="group py-3"
           >
             <span className="relative block h-px w-12 bg-white/25 md:w-20">
